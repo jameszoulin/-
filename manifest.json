@@ -1,0 +1,19 @@
+
+{
+  "name": "识车家 - AI 智能识车",
+  "short_name": "识车家",
+  "description": "基于 AI 的智能汽车百科全书，拍照即可识别车型并获取详细参数。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101d22",
+  "theme_color": "#2bbdee",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3202/3202926.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

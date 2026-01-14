@@ -1,0 +1,7 @@
+{
+  "name": "Copy of 识车家 (Car Identification)",
+  "description": "An AI-powered automotive encyclopedia that identifies car models from photos and provides detailed specifications.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
